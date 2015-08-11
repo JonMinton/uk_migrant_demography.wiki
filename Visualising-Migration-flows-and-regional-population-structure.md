@@ -140,6 +140,7 @@
 * Humans as experts at pattern recognition
 * importance of data vis for adding value to existing data
 * importance of understanding these complex patterns for making correct regional planning decisions
+
 ## Further research
 * Applicability of the code developed here to other migration and population count data
   * Examples of other datasets that could be used
