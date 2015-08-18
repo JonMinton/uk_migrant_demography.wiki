@@ -27,6 +27,7 @@
 * A form of exploratory data analysis
 * Part of a process alongside statistical modelling
 * Aim is to turn data into insight
+
 ### History and Principles
 * Tukey - exploratory data analysis
 * Tufte
