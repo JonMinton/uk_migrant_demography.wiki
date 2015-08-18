@@ -125,6 +125,8 @@ The structure of this paper is as follows: ....
 
 # Results
 
+![the data tableau](https://github.com/JonMinton/uk_migrant_demography/blob/master/figures/regions/uk_inflow_outflow_context.png)
+
 * Present the figure but strongly encourage people to print this out at A3 or larger size. 
 
 ## London and the rest
