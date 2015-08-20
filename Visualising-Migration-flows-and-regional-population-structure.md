@@ -74,6 +74,9 @@ The structure of this paper is as follows: ....
  
 # Methods 
 ## The data
+
+The data used in the examples presented here are produced by the Office for National Statistics in England and Wales and the National Records of Scotland. Population estimates are published at mid-year intervals using the cohort-component method, with the base as the decennial census. Births are added to and deaths subtracted from the rolled forward population using the Civil Registration System. Internal migration is estimated using National Health Service data, where a migrant registers a change of address with their doctor. International migration is estimated using a sample survey of people entering and leaving via port or airport, with migrants being distributed sub-nationally based on their response to questions and a range of survey datasets. While vital registration data are considered to be very complete (it being a legal requirement to register a birth or death), migration data are considered less complete, a subject of considerable attention: see Lomax et al. (2013) for discussion of internal migration and Stillwell et al. (2010) for international migration.
+
 * UK Components of Change data 
 * Who produces it?
 * What does it contain?
@@ -178,3 +181,7 @@ The structure of this paper is as follows: ....
   * reproducibility of code and re-usability of code to other data
 * Applicability of general data visualisation and visual design principles for thinking about how best to represent extant datasets
 
+#References
+Lomax, N., Norman, P., Rees, P. and Stillwell, J. (2013) Subnational migration in the United Kingdom: producing a consistent time series using a combination of available data and estimates. Journal of Population Research 30(3): 265-288. DOI 10.1007/s12546-013-9115-z.http://link.springer.com/article/10.1007%2Fs12546-013-9115-z
+
+Stillwell, J., Duke-Williams, O. and Dennett, A. (2010) Interaction data: definitions, concepts and sources. In Stillwell, J., Duke-Williams, O. and Dennett, A., eds. Technologies for migration and commuting analysis: spatial interaction data applications. New York: IGI Global, pp.1-30.
