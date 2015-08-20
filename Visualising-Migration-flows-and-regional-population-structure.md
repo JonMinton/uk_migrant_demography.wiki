@@ -1,3 +1,18 @@
+# STRUCTURED ABSTRACT (250 words)
+BACKGROUND
+Understanding the size and composition of sub-national populations is essential for effective resource allocation and planning for demographic change. We present a method for visualising the size, age structure, dependency ratios and migration history for any area over time which is both easy to understand and visually appealing, providing a tool which can be used to convey these important demographic information to a wide range of users.
+OBJECTIVE
+The study presents a method for presenting a multi-faceted demographic dataset in a way which conveys maximum information. It is reproducible and can be applied to data from any spatial system. 
+METHODS
+We take publicly available data for UK regions which details the size and age breakdown of the population, along with the internal and international migration flows for the period 2002-2013. We visualise these data using a tiled array of images which each contain over 400 values, using the ggplot2 package in R.
+RESULTS
+A large amount of information on demographic change over time at regional level is conveyed in a clear and accessible way using the method, and we argue that it can be easily applied to datasets from other countries and at different spatial scales. Analysis of our regional  time-series shows that elderly dependency ratios are increasing, a trend which looks set to continue. 
+CONCLUSIONS
+When presenting demographic information, our method can be used to convey a complex and changing pattern to a wide audience.
+CONTRIBUTION
+By taking multi-dimensional demographic data and presenting these in a way which is quick and easy to understand and interpret, we are providing a tool which can be used to convey a detailed message about change over time in a clear and concise way. These data are essential for a wide range of users, from academics to planners, and the code is fully reproducible with any dataset which contains the required demographic information.
+
+
 # Introduction
 
 Understanding population flows and population structure within regions and other small areas within a country is important for many reasons. For example knowing a region's current young adult population, and the associated fertility rates associated with different ages, can help with forecasting the number and age distribution of children in future years, with important implications for resource planning in terms of deciding the size and distribution of primary and secondary schools, for example. Likewise, knowing something about the number of older adults, just a few years short of retirement age, and their propensities to either migrate into or out of a region, can help to forecast how dependency ratios are likely to change over time; together with some knowledge about the ages at which older males and females tend to become 'elderly' and frail, and so increasingly dependent on health and social care facilities, can help regions to plan effectively to meet future health and social care needs. Understanding the population structure within the working age population, and how this is changing over time, can help planners better understand how much income and wealth is being generated within that region, and so to predict that amount of funding for services that is likely to be received now and in the future through regional taxation, and so whether this is likely to be sufficient to provide current and future public service needs. Similar concerns also face private sector and third sector organisations, whose customers, users and clients tend to be drawn from particular demographic groupings, and so knowledge of regional demographic structure is valuable for them as well. 
@@ -157,5 +172,4 @@ The structure of this paper is as follows: ....
   * Examples of other datasets that could be used
   * reproducibility of code and re-usability of code to other data
 * Applicability of general data visualisation and visual design principles for thinking about how best to represent extant datasets
-
 
