@@ -1,14 +1,19 @@
-# STRUCTURED ABSTRACT (250 words)
+# Structured Abstract (250 words)
 BACKGROUND
-Understanding the size and composition of sub-national populations is essential for effective resource allocation and planning for demographic change. We present a method for visualising the size, age structure, dependency ratios and migration history for any area over time which is both easy to understand and visually appealing, providing a tool which can be used to convey these important demographic information to a wide range of users.
+Understanding the size and composition of sub-national populations is essential for effective resource allocation and planning for demographic change. We present a method for visualising the size, age structure, dependency ratios and migration history for any area over time which is both easy to understand and visually appealing, providing a tool which can be used to convey these important demographic information to a wide range of users.  
+
 OBJECTIVE
 The study presents a method for presenting a multi-faceted demographic dataset in a way which conveys maximum information. It is reproducible and can be applied to data from any spatial system. 
+
 METHODS
-We take publicly available data for UK regions which details the size and age breakdown of the population, along with the internal and international migration flows for the period 2002-2013. We visualise these data using a tiled array of images which each contain over 400 values, using the ggplot2 package in R.
+We take publicly available data for UK regions which details the size and age breakdown of the population, along with the internal and international migration flows for the period 2002-2013. We visualise these data using a tiled array of images which each contain over 400 values, using the ggplot2 package in R.  
+
 RESULTS
 A large amount of information on demographic change over time at regional level is conveyed in a clear and accessible way using the method, and we argue that it can be easily applied to datasets from other countries and at different spatial scales. Analysis of our regional  time-series shows that elderly dependency ratios are increasing, a trend which looks set to continue. 
+
 CONCLUSIONS
-When presenting demographic information, our method can be used to convey a complex and changing pattern to a wide audience.
+When presenting demographic information, our method can be used to convey a complex and changing pattern to a wide audience.  
+
 CONTRIBUTION
 By taking multi-dimensional demographic data and presenting these in a way which is quick and easy to understand and interpret, we are providing a tool which can be used to convey a detailed message about change over time in a clear and concise way. These data are essential for a wide range of users, from academics to planners, and the code is fully reproducible with any dataset which contains the required demographic information.
 
